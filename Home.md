@@ -1,6 +1,5 @@
-Welcome to the the-hobby-hub wiki!
-
 # Weekly Status Reports:
+This is where all of our team's weekly status reports will be located.
 
 ## Fall
 
