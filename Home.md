@@ -1,6 +1,11 @@
+
+# Project Proposal:
+The project proposal is a formal description of the project. It includes a description, required technologies and facilities and a detailed development plan of the project lifecycle.<br>
+[Project Proposal](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Project-Proposal)
 # Weekly Status Reports:
-This is where all of our team's weekly status reports will be located.
+Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
 
 ## Fall
 
 [Week 2 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-2-Status-Report)
+[Week 3 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-3-Status-Report)
