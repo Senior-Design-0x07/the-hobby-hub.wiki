@@ -15,9 +15,9 @@ Last week we finalized our project proposal with requested edits from our projec
 For our 2nd week of senior design, we individually revised and finished the project proposal. From this, we continued to discuss more in depth what linux distributions to select, what programming languages we will use, as well as what development board we will need. Equal contributions were made in terms of project idea determination as well as creating/editing our project proposal and our discussions.
 ### Individual Contributions
 **Draven:** Made revisions on the project proposal. Setup Github WikiWorking on providing project research investigation starting points. (~5hrs) <br> 
-**Declan:** Helped consider areas of risk in our project in terms of what needs further investigation in the near future. Made edits to the format and content of the project proposal overview, use cases, and development plan. (~5hrs)<br>
-**Andy:** Made small edits on the proposal as per the review comments. Looking into embedded boards to act as our “hobby hub”. (~5hrs)<br> 
-**Anthony:** Proofread final proposal draft, added a few revisions, as well as worked with Rock to find some standards that relate to our project. (~5hrs)<br>  
+**Declan:** Helped consider areas of risk in our project in terms of what needs further investigation in the near future. Made edits to the format and content of the project proposal overview, use cases, and development plan. (~5hrs) <br>
+**Andy:** Made small edits on the proposal as per the review comments. Looking into embedded boards to act as our “hobby hub”. (~5hrs) <br> 
+**Anthony:** Proofread final proposal draft, added a few revisions, as well as worked with Rock to find some standards that relate to our project. (~5hrs) <br>
 **Rock:** Co-wrote the standards section of the proposal document. Set up GitHub project, team, and repository, and set up a kanban board. (~5hrs) <br>
 
 # Discussion: 
