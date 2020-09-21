@@ -1,6 +1,6 @@
 # Fall Term - Week 2 - Status Report
 **Team: 0x07** <br>
-**Members: Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman** <br>
+**Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
 # Executive Summary: 
 Last week we finalized and agreed upon our project concept alongside stretch goals such that we have time to add extra features. We also created our initial draft for our project proposal, laying out the overview of our project as well as defining what deliverables/goals we had in mind.
 # Status Update:
