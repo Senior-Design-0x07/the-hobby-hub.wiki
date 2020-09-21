@@ -14,11 +14,11 @@ Last week we finalized and agreed upon our project concept alongside stretch goa
 ### Actual/Estimated Effort
 * For our 1st week of senior design, we individually sought to select potential project ideas that had sufficient content to produce a complete project while also consisting of relevant content that we would be interested in working on. From this, we agreed upon our project idea and created an initial project proposal draft. Equal contributions were made in terms of project idea determination as well as creating/editing our project proposal
 ### Individual Contributions
-Draven: Added the project description and overview <br>
-Declan: Edited project overview, market analysis, and development plan to clarify objectives of the overall project <br>
-Andy: Worked on the project proposal by adding the development plan section and making tweaks where necessary throughout the rest of the document <br>
-Anthony: Proofread project proposal for grammatical and logistical errors <br>
-Rock: Formatted the proposal in an appealing manner. Came up with “The Hobby Hub” name. Determined the Market Revenue Estimate. Made small edits throughout the document <br>
+**Draven:** Added the project description and overview <br>
+**Declan:** Edited project overview, market analysis, and development plan to clarify objectives of the overall project <br>
+**Andy:** Worked on the project proposal by adding the development plan section and making tweaks where necessary throughout the rest of the document <br>
+**Anthony:** Proofread project proposal for grammatical and logistical errors <br>
+**Rock:** Formatted the proposal in an appealing manner. Came up with “The Hobby Hub” name. Determined the Market Revenue Estimate. Made small edits throughout the document <br>
 
 # Discussion:
 During our meetings we discussed the ideas we had for a base model and functionality of our hobby hub. We wish to create a hub device where we have a lightweight OS on the embedded device to allow the majority of the power to be allocated towards running the programs and scheduling the tasks for the user device. We successfully agreed upon this project and came up with the idea on our own rather than using a predefined project. This creates the risk to make sure that our project was of sufficient scope for a senior design project, as well as leaving room for improvements and updates throughout each development cycle. 
