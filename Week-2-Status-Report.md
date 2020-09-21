@@ -3,7 +3,7 @@ Team: 0x07
 Members: Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman
 ## Executive Summary: 
 Last week we finalized and agreed upon our project concept alongside stretch goals such that we have time to add extra features. We also created our initial draft for our project proposal, laying out the overview of our project as well as defining what deliverables/goals we had in mind.
-##Status Update:
+## Status Update:
 * Completed Milestones:
 > * Reach an agreement upon our project idea as well as backup project ideas
 > * Create a project proposal draft
