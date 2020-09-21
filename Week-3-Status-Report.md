@@ -1,5 +1,5 @@
 # Fall Term - Week 3 - Status Report
-### **Team: 0x07** <br>
+**Team:** 0x07 <br>
 **Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
 # Executive Summary: 
 Last week we finalized our project proposal with requested edits from our project advisor and expanded on sections which were lacking detail. Further clarification on the project description was needed to fully understand the engineering challenge. We set up a github repository, began discussing potential languages to use, and continued to ponder what Linux distribution we would like to use as well as the necessary packages needed to make our own image.
