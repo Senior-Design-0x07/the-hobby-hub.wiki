@@ -14,4 +14,5 @@ Weekly status reports help communicate exactly what was done on the project each
 
 [Week 2 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-2-Status-Report) <br>
 [Week 3 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-3-Status-Report) <br>
+[Week 4 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-4-Status-Report) <br>
 
