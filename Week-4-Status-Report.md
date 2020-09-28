@@ -6,15 +6,15 @@ Last week we finalized our project proposal with requested edits from our projec
 
 # Status Update: 
 ### Completed Milestones:
-* Choose 2 approaches for our project
-* Began work on the technology and investigation report
-* Selected a microcontroller as the base piece of hardware for our project
+* Choose (2) approaches for our project
+* Began work on the technology and concept investigation report (identifying key areas of risk)
+* Selected a microcontroller as the base piece of hardware for one potential approach towards implementing our design
 ### Current Milestones:
 * Evaluate the current market for competing products/solutions
-* Finish the technology and investigation report 
-* Elaborate on the standards and constraints laid out in project proposal
+* Finish the technology and concept investigation report 
+* Elaborate on the engineering standards and realistic constraints laid out in our project proposal
 ### Actual/Estimated Effort
-* For our third week of senior design, we began to talk about different approaches to our proposed senior design project. From this, we came to the 2 approaches that we will be expanding on in the technology and investigation report. One approach being a mostly hardware approach w/ a software package, while the other approach is a completely software application that synthesizes a file down to a dev board.  Equal contributions were made in terms of project idea determination as well as creating/editing our project proposal and our discussions.
+* For our third week of senior design, we began to talk about different approaches to our proposed senior design project. From this, we came to the (2) approaches that we will be expanding on in the technology and concept investigation report. One approach being a mostly hardware approach w/ a software package, while the other approach is a completely software application that synthesizes a file down to a dev board.  Equal contributions were made in terms of project idea determination as well as creating/editing our project proposal and our discussions.
 ### Individual Contributions
 * Draven: Added overview and discussion to each of the proposed solutions in the technology investigation report. Also investigated two competing solutions. (~4hrs)
 * Declan: Worked on approach #2 and how such an approach meets our proposed design. Helped note risk areas (things we don't understand 100% yet) and developed cost evaluations for each approach. Edited weekly status report (Actual: ~3hrs, Estimated: ~3hrs)
