@@ -17,8 +17,8 @@ Last week we finalized our project proposal with requested edits from our projec
 * For our third week of senior design, we began to talk about different approaches to our proposed senior design project. From this, we came to the 2 approaches that we will be expanding on in the technology and investigation report. One approach being a mostly hardware approach w/ a software package, while the other approach is a completely software application that synthesizes a file down to a dev board.  Equal contributions were made in terms of project idea determination as well as creating/editing our project proposal and our discussions.
 ### Individual Contributions
 * Draven: Added overview and discussion to each of the proposed solutions in the technology investigation report. Also investigated two competing solutions. (~4hrs)
-* Declan: 
-* Andy: Worked on implementation 1 of the technical report as well as adding details and corrections throughout the report.  (Actual: ~3hrs, Estimated: ~2hrs)
+* Declan: Worked on approach #2 and how such an approach meets our proposed design. Helped note risk areas (things we don't understand 100% yet) and developed cost evaluations for each approach (Actual: ~3hrs, Estimated: ~3hrs)
+* Andy: Worked on approach #1 of the technical report as well as adding details and corrections throughout the report.  (Actual: ~3hrs, Estimated: ~2hrs)
 * Anthony: Began to help the team conceptually understand the 2 different approaches to our project as well as helping the team get organized into starting work on the technology and investigation report. (Actual: ~3hrs, Estimated: ~2hrs)
 * Rock: Helped define and clarify the multiple approaches for The Hobby Hub. Focused on software only solution investigation. (Actual: ~3hrs, Estimated: ~3hrs)
 
