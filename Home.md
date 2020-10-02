@@ -7,6 +7,11 @@ Home Page for the hobby hub project. Created by MSOE 2020 senior design team 0x0
 # Project Proposal:
 The project proposal is a formal description of the project. It includes a description, required technologies and facilities and a detailed development plan of the project lifecycle.<br>
 --> [Project Proposal](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Project-Proposal) <--
+
+# Technology Concept and Investigation Report:
+A review of competing products, investigation and explanation of each two approaches to solving the problem, and project standards/constrains analysis.  <br>
+--> [Technology Concept and Investigation Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Project-Proposal) <--
+
 # Weekly Status Reports:
 Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
 
