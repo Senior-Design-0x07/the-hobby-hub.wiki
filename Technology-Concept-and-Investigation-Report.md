@@ -69,7 +69,7 @@ Once we finish prototyping if we were to make this in bulk and sell it we would 
 # Approach #2 - Software Package Only
 Our second approach is to create an open source software application to synthesize all of the user’s programs into a single source file compiled down to a single binary package for a user’s own development board. Since we have already considered using a BeagleBone Green Wireless mini PC, we could use that in our testing, or our own raspberry pi, lower-cost Arduino, or Nucleo STM32 boards from previous projects that we have readily available.
 System Block Diagram (Hardware and Software Components)
-![Software System Block Diagram Approach 2](https://imgur.com/a/j8q5ehF)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/mL2HTaw"  ><a href="//imgur.com/a/mL2HTaw">Software System Block Diagram</a></blockquote><br>
 ## Figure 2 - Software only approach
 Figure 2 shows what we envision our software only solution may provide. The user will provide their programs, then our software would synthesize them into a single C program with any necessary pin assignments and use the appropriate compiler for the user’s development board to compile the synthesized code into a binary executable to be run on the bare metal.
 
