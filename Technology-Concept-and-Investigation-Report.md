@@ -27,7 +27,7 @@ Alternatively, the other major software based option is the use of a real time o
 Our first approach is to use a BeagleBone Green Wireless mini PC with a Linux OS, our own custom program manager, and our own pin manager. The BeagleBone has many features that we can use in our design to test and develop our product. We will be using the BeagleBone as our dev board in order to prototype and demonstrate the proof of concept of the Hobby Hub and ensure it functions correctly. These features and design implementations will be expounded upon further through the rest of this report about our first design approach.
 
 ## System Block Diagram (Hardware and Software Components)
-
+![Hardware-Software System Block Diagram Approach 1](https://imgur.com/a/pmLQVge)
 Figure 1 - BeagleBone Green Mini-PC  w/ Software Package <br> <br> <br>
 
 Figure 1 describes our product and all of the components we will be building. We will be creating a software package with a custom program manager, pin manager, and web service potentially. The components that are inside a diamond shape like the web service are the team’s stretch goals. We will also be creating a hardware package as a stretch goal potentially adding wireless pins and increased I/O. The other component we will be building is a user interface where the user can easily upload programs to then be packaged and/or synthesized down to the BeagleBone Green Wireless mini PC and executed.
@@ -69,7 +69,7 @@ Once we finish prototyping if we were to make this in bulk and sell it we would 
 # Approach #2 - Software Package Only
 Our second approach is to create an open source software application to synthesize all of the user’s programs into a single source file compiled down to a single binary package for a user’s own development board. Since we have already considered using a BeagleBone Green Wireless mini PC, we could use that in our testing, or our own raspberry pi, lower-cost Arduino, or Nucleo STM32 boards from previous projects that we have readily available.
 System Block Diagram (Hardware and Software Components)
-
+![Software System Block Diagram Approach 2](https://imgur.com/a/j8q5ehF)
 ## Figure 2 - Software only approach
 Figure 2 shows what we envision our software only solution may provide. The user will provide their programs, then our software would synthesize them into a single C program with any necessary pin assignments and use the appropriate compiler for the user’s development board to compile the synthesized code into a binary executable to be run on the bare metal.
 
