@@ -1,8 +1,8 @@
 # Fall Term - Week 5 - Status Report
 
 
-## Team: 0x07 \
-Members: Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman
+## Team: 0x07
+## Members: Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman
 
 
 # Executive Summary: 
