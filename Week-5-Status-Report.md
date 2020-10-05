@@ -1,10 +1,6 @@
 # Fall Term - Week 5 - Status Report
-
-
-## Team: 0x07
-## Members: Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman
-
-
+**Team:** 0x07 <br>
+**Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
 # Executive Summary: 
 
 Last week we finalized our two major competing solutions and started the technology investigation report draft. This week we continued the draft by completing the rest of the minor sections we had not done in the previous week and reviewing the draft as a whole. The draft was handed off to our project advisor for initial review and those comments were addressed as we further reviewed the document. Lastly, diagrams were created and reviewed as a team and the final document was reviewed individually by each of the team members to ensure we were all in agreement.
