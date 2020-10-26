@@ -1,0 +1,32 @@
+# Fall Term - Week 8 - Status Report
+**Team:** 0x07 <br>
+**Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
+# Executive Summary:
+Last week, we started the System Requirements Specification rough draft in hopes of having it done by this week so that we can spend the following week revising and improving the report. Much of the draft is currently completed with only a few minor sections left. The goal is to hand off the draft at the beginning of week 8 to allow our advisor to review before submitting it at the end of week 8. Unfortunately, the development boards' arrival has been delayed and we are now hoping to get them by the end of week 8 so we can start physical development. Aside from our latest report, this week we have created likely Jira tasks to guide initial development and further research has been done into how the UI and interfacing with the board will be done.
+
+# Status Update: 
+### Completed Milestones:
+* Completed System Requirements Specification rough draft
+* Ordering (5) x BeagleBone Green Wireless boards from a different source
+* Chose a server-side framework, client-side framework, and mobile-app framework
+* Beginning to organize programming tickets and qualities using Github
+### Current Milestones:
+* Complete System Requirements Specification final draft after receiving advisor feedback
+* Continue research on web UI interfacing with BeagleBone board
+* Consider assignment of individuals to certain initial development tasks
+### Actual/Estimated Effort
+* For our eighth week of senior design, we plan to finish the System Requirements Specification and continue to research how to create an effective Web UI that interfaces with our Beaglebone board. We are hoping to receive our boards somewhat soon so that we can learn all there is to know about them in preparation for active design of our system next quarter. Our vendor has taken a  considerable amount of time to fulfill this order so we are pursuing other options currently.
+### Individual Contributions
+* Draven: Contributed to System Requirements Specification draft by adding to a few key sections. Aided teammates with questions on other sections. Helped on the status report, attended weekly meetings. Created many of the initial Jira tasks required for starting development. (Actual: ~6hrs, Estimated: ~6hrs)
+* Declan: Generated investigation of several system inputs and outputs such as the wireless communications on the board for System Requirements Specification draft. Completed discussion of wireless I/O pins as a system capability and made weekly status report discussion. Uploaded status report to GitHub wiki.
+(Actual: ~5hrs, Estimated: ~5hrs)
+* Andy: Worked on the System Requirements Specification draft (specifically the custom pin manager under the major system capabilities and all of the major system operating conditions) and made future plans for how we are going to move forward with the physical tasks each person will be doing. Also, made efforts to ensure we can get the boards within a timely fashion. Wrote the plan update and conclusion on the status report (Actual: ~5hrs, Estimated: ~6hrs)
+* Anthony: Continued to work and organize the SRS report evenly with the other group members. Began research on everything dealing with our web interface. I spoke with Dr. Meier and Dr. Rothe on how to wrap my head around passing user programs and data over the internet from our board to the website and our website to the board. I helped facilitate our full-stack development programs we will use for our web interface as well as researching many server-side frameworks, client-side frameworks, and mobile-app framework. (Actual: ~5hrs, Estimated: ~6hrs)
+* Rock: Completed two major major system capabilities / functional requirements: the environment for creating single-purpose user-defined programs and the library to Interface with BeagleBone I/O. Researched existing ways to interface with the BeagleBone using included libraries, and fleshed out our methods for creating a user-friendly environment for adding programs. Laid out the main physical, performance, and security constraints that our system has or will have. Attended weekly meetings. 
+(Actual: ~6hrs, Estimated: ~6hrs)
+# Discussion
+The focus of the past week was obtaining a solid rough draft of our System Requirements Specification such that we could improve upon it per advisor feedback. From this report, we were able to define what tools would be necessary to begin feature development in the following weeks. Beyond what tools we would need, we agreed upon a list ordering system features / functional requirements in terms of priority. Initial development tasks were created in GitHub such that we can assign issues at a later date and begin prototyping as soon as we obtain our order of boards. Thanks to discussions organized by Anthony, we have been able to dive deeper into setting up and connecting to a proposed webserver. Other considerations were made towards what code would be necessary at startup in order to use the wireless capabilities of the board (WiFi, Bluetooth).
+# Plan Update
+Following the end of week 7, we finished up working on the draft for the System Requirements Specification. This will allow us to get feedback and make corrections to the report before the final draft submission deadline. We have continued having problems with our board distributor and are now attempting to cancel the original order and order from a new source. This will allow us to begin working on the project early. Moving forward, we are beginning to assign specific tasks to individual group members so that we can hit the ground running once our boards eventually arrive. Experimenting with the boards will help us develop a more concrete plan for developing our design. Furthermore, we can make sure that steady and continuous progress is made throughout the entire duration of this project provided we prepare and plan accordingly.
+# Conclusion 
+Looking towards week 8, we will be finishing work on the System Requirements Specification per initial feedback. From there, we can look towards completing our project presentation for the end term while starting development of our proposed design. Pending the arrival of the boards, we can use the remaining weeks of this term to figure out what work it will take to implement features necessary to our design.
