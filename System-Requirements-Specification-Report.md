@@ -1,4 +1,4 @@
-# **The Hobby Hub** \
+# **The Hobby Hub**
 System Requirements Specification Report
 
 **Senior Design Team 0x07**
