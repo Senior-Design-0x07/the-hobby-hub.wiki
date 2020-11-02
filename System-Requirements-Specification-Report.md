@@ -1,9 +1,9 @@
 # **The Hobby Hub**
-System Requirements Specification Report
+**System Requirements Specification Report**
 
 **Senior Design Team 0x07**
 
-Rock Boynton, Draven Schilling, Andy Iliescu, Anthony Bartman, Declan Bruce
+_Rock Boynton, Draven Schilling, Andy Iliescu, Anthony Bartman, Declan Bruce_
 
 ## **October 30, 2020**
 
