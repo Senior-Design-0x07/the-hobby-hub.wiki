@@ -2,7 +2,8 @@
 System Requirements Specification Report
 
 **Senior Design Team 0x07**
-</br> Rock Boynton, Draven Schilling, Andy Iliescu, Anthony Bartman, Declan Bruce
+
+Rock Boynton, Draven Schilling, Andy Iliescu, Anthony Bartman, Declan Bruce
 
 ## **October 30, 2020**
 
