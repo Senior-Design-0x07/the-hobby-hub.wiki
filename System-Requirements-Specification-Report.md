@@ -1,4 +1,5 @@
-# **The Hobby Hub**
+# **Official Document Located Here** -->[System Requirements Specification Report](https://docs.google.com/document/d/1MnFOc3usolES8BnY9TAL25WDwFvEIZiJJ0DOErCEP6Y/edit?usp=sharing) <br>
+
 **System Requirements Specification Report** <br>
 **Senior Design Team 0x07** <br>
 _Rock Boynton, Draven Schilling, Andy Iliescu, Anthony Bartman, Declan Bruce_
