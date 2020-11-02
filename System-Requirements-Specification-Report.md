@@ -2,52 +2,51 @@
 **System Requirements Specification Report** <br>
 **Senior Design Team 0x07** <br>
 _Rock Boynton, Draven Schilling, Andy Iliescu, Anthony Bartman, Declan Bruce_
-
-## **October 30, 2020**
+**October 30, 2020**
 
 # Table of Contents
-Table of Contents	2
-Introduction	4
-System Purpose	4
-System Scope	4
-Definitions, acronyms, and abbreviations	5
-References	6
-System Overview	6
-System Description	7
-Major system capabilities / functional requirements	8
-Runs multiple user-defined programs (Linux distro with Systemd service/custom Linux distro)	8
-Custom Pin Manager	8
-Library to Interface with BeagleBone I/O	10
-Environment for creating single-purpose user-defined programs	10
-Web and mobile app remotely interfacing with BeagleBone development board	11
-Wireless I/O Pins	12
-Custom Program Manager	13
-System operating conditions	13
-Political / Legal	13
-Market	14
-Standards and technical policies	15
-Cultural	15
-Major system constraints	15
-System assumptions and dependencies	15
-Intended environment	16
-Example operational scenarios	16
-Interfacing with the system	16
-System Inputs & Outputs	16
-User-defined software	16
-microSD Card Slot	17
-GPIO pins	17
-Grove connectors	18
-Wireless communications	18
-Bluetooth	18
-Wi-Fi	19
-Web Server	19
-System capabilities, conditions, and constraints	19
-Physical	19
-Processor: AM335x 1GHz ARM® Cortex-A8	20
-Connectivity	20
-Software Compatibility	21
-Performance	21
-Security	21
+Table of Contents	2 <br>
+Introduction	4 <br>
+System Purpose	4 <br>
+System Scope	4 <br>
+Definitions, acronyms, and abbreviations	5 <br>
+References	6 <br>
+System Overview	6 <br>
+System Description	7 <br>
+Major system capabilities / functional requirements	8 <br>
+Runs multiple user-defined programs (Linux distro with Systemd service/custom Linux distro)	8 <br>
+Custom Pin Manager	8 <br>
+Library to Interface with BeagleBone I/O	10 <br>
+Environment for creating single-purpose user-defined programs	10 <br>
+Web and mobile app remotely interfacing with BeagleBone development board	11 <br>
+Wireless I/O Pins	12 <br>
+Custom Program Manager	13 <br>
+System operating conditions	13 <br>
+Political / Legal	13 <br>
+Market	14 <br>
+Standards and technical policies	15 <br>
+Cultural	15 <br>
+Major system constraints	15 <br>
+System assumptions and dependencies	15 <br>
+Intended environment	16 <br>
+Example operational scenarios	16 <br>
+Interfacing with the system	16 <br>
+System Inputs & Outputs	16 <br>
+User-defined software	16 <br>
+microSD Card Slot	17 <br>
+GPIO pins	17 <br>
+Grove connectors	18 <br>
+Wireless communications	18 <br>
+Bluetooth	18 <br>
+Wi-Fi	19 <br>
+Web Server	19 <br>
+System capabilities, conditions, and constraints	19 <br>
+Physical	19 <br>
+Processor: AM335x 1GHz ARM® Cortex-A8	20 <br>
+Connectivity	20 <br>
+Software Compatibility	21 <br>
+Performance	21 <br>
+Security	21 <br>
 
 # Introduction
 ### System Purpose
