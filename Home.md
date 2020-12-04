@@ -15,7 +15,7 @@ A review of competing products, investigation and explanation of each two approa
 # Weekly Status Reports:
 Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
 
-## Fall
+## Fall Term
 
 [Week 2 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-2-Status-Report) <br>
 [Week 3 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-3-Status-Report) <br>
@@ -23,4 +23,11 @@ Weekly status reports help communicate exactly what was done on the project each
 [Week 5 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-5-Status-Report) <br>
 [Week 6 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-6-Status-Report) <br>
 [Week 7 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-7-Status-Report) <br>
+[Week 8 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-8-Status-Report) <br>
+[Week 9 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-9-Status-Report) <br>
+[Week 10 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-10-Status-Report) <br>
+
+## Winter Term
+
+[Week 1 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Week-1-Status-Report) <br>
 
