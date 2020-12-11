@@ -13,7 +13,7 @@ A review of competing products, investigation and explanation of each two approa
 --> [Technology Concept and Investigation Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Technology-Concept-and-Investigation-Report) <--
 
 # System Requirements Specification Report
---> [System Requirements Specification Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Technology-Concept-and-Investigation-Report) <--
+--> [System Requirements Specification Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/System-Requirements-Specification-Report) <--
 
 # Weekly Status Reports:
 Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
