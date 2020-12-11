@@ -12,6 +12,9 @@ The project proposal is a formal description of the project. It includes a descr
 A review of competing products, investigation and explanation of each two approaches to solving the problem, and project standards/constrains analysis.  <br>
 --> [Technology Concept and Investigation Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Technology-Concept-and-Investigation-Report) <--
 
+# System Requirements Specification Report
+--> [System Requirements Specification Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Technology-Concept-and-Investigation-Report) <--
+
 # Weekly Status Reports:
 Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
 
