@@ -33,4 +33,7 @@ Weekly status reports help communicate exactly what was done on the project each
 ## Winter Term
 
 [Week 1 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Winter)-Week-1-Status-Report) <br>
+[Week 2 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Winter)-Week-2-Status-Report) <br>
+[Week 3 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Winter)-Week-3-Status-Report) <br>
+
 
