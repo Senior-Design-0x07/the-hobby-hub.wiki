@@ -1,4 +1,4 @@
-
+** these setup instructions are subject to change as a dedicated development environment is ideal but likely out of the scope of this project.
 ## Development Instructions Rev 1.0 ~~
 1. Connect the hobby hub via provided USB cable to your development computer. It will take aproximatly 3 minutes to boot before you can connect to the board. The Bluetooth light being on is a good indicator on when it is almost finished booting up.
 2. Download VS Code: https://code.visualstudio.com/download and get the following extensions
