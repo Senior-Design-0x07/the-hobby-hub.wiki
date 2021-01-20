@@ -1,1 +1,40 @@
-Placeholder
+# Winter Term - Week 6 - Status Report
+**Team:** 0x07 <br>
+**Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
+# Executive Summary:
+This week we have continued web development, establishing aspects such as where data should be stored and what information on the web side will need to be obtained from the board. On the front end, research is continuing in terms of how to use Dart and Flutter in order to create functional web pages that relay information regarding the board. Progress has been made with creating a pin manager while in future weeks we can expand upon this feature by displaying this information from a web page. Aside from the pin manager, work has also been put towards setting up a user development environment and creating a new version of our wifi connectivity script.
+
+# Status Update: 
+### Completed Milestones:
+* Documentation for the user setup environment has begun, not finished.
+* Bug Fixes to the setup resources for the front end development.
+* Tested some initial code for HTTPS, however it’s still not all there yet. 
+* Added a GET request example which we’ll use going forward to communicate between the board and web UI.
+* Created initial source code for the pin manager. Review for this code is incomplete however much of the basic functionality is there. 
+* Work on adapting the wifi script to not refresh the local IP every 20 minutes
+### Current Milestones:
+* Finish review on pin manager and get that code merged in
+* Finish PR for all of the user setup library and get that code merged in
+* Expand the program manager with functionality to close running programs and add additional programs on the fly
+* Continue development on the web UI. Currently working towards pages including a program manager, pin manager, wifi connection page, and perhaps a central home page. Future plans include a page for logging errors or data
+### Actual/Estimated Effort
+* In our 6th week of development it’s been primarily a work week in that the only new thing is the pin manager. The web UI startup is turning out to be slower than we originally expected with difficulties on the initial learning curve and coordination between three members. We’re still optimistic that we’ll have some good web UI features to demo in the coming weeks. Finally we finished the Cron job but unfortunately it’s changing the local network IP every ~20min, and in order to have a single web UI hostname, we need this not to change. Probably most importantly this week we’ve got the initial PR for the pin manager out which has much of the basic (get and request) features along with creating the structure the web UI will read. There is still a bit of finalizing that needs to be done before it’s merged in though. Lastly, documentation for the user in how to setup the board for testing/writing code is there. 
+### Individual Contributions
+* Draven: This week I’ve started the documentation for setting up the user programming environment. A separate wiki page is created for this purpose. Additionally, I’ve worked on the beginnings of a python module for which we will be bundling with the device that adds our additional functionality. (Actual: ~8hrs, Estimated: ~8hrs)
+* Declan: I’ve spent some time looking into using a “file picker” widget such that users could upload programs from our web UI to the board. We concluded that since user development is happening on the board, we are holding off on this program uploading feature and focusing more on a page that reports what programs are running. (Actual: ~7hrs, Estimated: ~8hrs)
+* Andy: Began working with flutter and designing the layout of my webpages. Will continue to be looking more into how to make the most use out of flutter since there is a lot to learn. (Actual: ~10hrs, Estimated: ~13hrs)
+* Anthony: Continued learning best practices for organizing a flutter project and how to code with Dart and Flutter. Created a simple HTTP service library for the web team to use when interfacing with the backend. Beginning to understand how to combine Rock’s backend pin manager code with my frontend pin manager front end. Andy is working on WiFi screen, Declan is working on Program Manager UI, and Anthony is working on the Pin Manager UI in conjunction with Rock. (Actual: ~6hrs, Estimated: ~9hrs)
+* Rock: Completed basic pin manager functionality and submitted a pull request. The pin manager functions are just called through the command line with arguments for using the different features. WE are still trying to figure out how the pin manager will work with user programs, though (either through their programs or setting up through the web UI. (Actual: ~9hrs, Estimated: ~10hrs)
+
+# Discussion
+At the start of our sixth week of winter term, we have been able to establish functionality for our pin manager and we are working towards refining this feature to fit our original design goals. Beyond that, we are seeking to create functional web pages such that we can demo web features interacting with core features on our board. <br>
+	Anthony has continued development on our front end and back end by researching how to create an HTTP service class to easily interface with the backend. He has continued researching and using Dart/Flutter to create the Pin Manager UI. Andy is working on the WiFi connectivity web page, Declan will be working on the program manager page, and Anthony will be available for support across all web development efforts. <br>
+	Draven has been focused on furthering the user development environment as well as the documentation denoting how to use it. Aside from that, we’ve been discussing where users will be able to upload program files. We were planning on having a way for users to upload programs to the board from our web UI, but this feature has been put on hold for now because the only way users can create programs for the board currently is on the board itself. That being said, it makes more sense for our team to focus on other web features first. <br>
+Andy has been assigned a ticket on creating a flutter frontend web page to be used in conjunction with his WiFi scripts such that users can add their home network to the board on startup without having to input console commands. <br>
+Rock has continued work on the pin manager from the backend and continues working with Anthony to understand how to coordinate the frontend with the backend. He has basic functionality of the pin manager up and running and continues to communicate with Anthony on how to make our pin manager work. <br>
+Declan has been assigned a ticket to create the program manager UI. He has continued researching how to use Dart and Flutter in order to create a basic webpage. In the upcoming weeks, he will be working Rock’s program manager from the backend in order to communicate with his frontend program manager UI. <br>
+Overall, many members of the group have consistently contributed many work hours towards this project. We have finished or at least created a basic functionality of most of our main goals of our hobbyhub system and will hopefully have a demo soon.
+# Plan Update
+We have set up a VSCode environment to allow the user to use it for development however documentation on that setup for the user still needs to be created. As far as our plan moving forward, we will continue working on getting functionality of the pin manager working as well as beginning to create the frontend web UI that the user will be interacting with. We are beginning to reach the end of the fundamental features that we need to implement and will hopefully finish a prototype within the coming weeks for our winter term demo.
+# Conclusion 
+Venturing towards week 7, we will be continuing to work through some core features we want to get implemented. So far we have had some success with implementing some features and we are moving along at a reasonable pace in terms of our flutter frontend, flask backend, and pin manager.  Looking towards the future we will be able to finish the fundamental functionality prior to our deadline so that we can potentially start working on some of our stretch goals as well. 
