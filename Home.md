@@ -44,3 +44,8 @@ Weekly status reports help communicate exactly what was done on the project each
 [Week 7 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Winter)-Week-7-Status-Report) <br>
 [Week 8 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Winter)-Week-8-Status-Report) <br>
 [Week 9 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Winter)-Week-9-Status-Report) <br>
+
+## Spring Term
+
+[Week 2 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Spring)-Week-2-Status-Report) <br>
+[Week 3 ](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/(Spring)-Week-3-Status-Report) <br>
