@@ -1,0 +1,37 @@
+# Spring Term - Week 4 - Status Report
+**Team:** 0x07 <br>
+**Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
+# Executive Summary:
+This week we have nearly finished up our front end integration with the back end features. Notably the wifi page was completed as it now does all of the expected functionality. Further work will be put into parsing text and making quality of life improvements like alerts going forward. The pin manager has come along nicely and the front end for the program manager is well under way as the backend scripts are complete and it is now a matter of linking them to the front end via GET and POST requests. 
+
+# Status Update: 
+### Completed Milestones:
+* Create PR for command line utility
+* Made documentation for command line utility
+* Review of both command line utility and pin manager
+* Completion of wifi page. Awaiting PR
+* Got errors displaying correctly on the web ui
+* Updated pin manager to reflect changes in PR and removed deprecated sections.
+* Integration with front and backend pin manager. A few conferences with this as well since there is a lot of coordination needed
+### Current Milestones:
+* Continued integration between front end and back end pin manager.
+* Cross feature integration overall; make sure individual parts work together as a system (our latest demo attempts helped us realize some of these issues)
+* Add logging functionality to the back end library
+* Finish development of program manager and pin manager web pages
+### Actual/Estimated Effort
+* We wanted to have both pin manager and command line utility pr’s merged in this week. Unfortunately both are still outstanding with some more moderate changes required for the pin manager. Great progress on the wifi page was completed with that being merged in here shortly. Discussions for linking the program manager page are done and the front end is ready for the command line utility to be merged in. Ideally we get all of this merged in this following week with only the logging left.
+### Individual Contributions
+* Draven: Worked on finishing the command line script. PR was posed near the beginning and most of the time was bugfixes and discussion on merging. Also made a documentation page on how to use it for the end user.. (Actual: ~8hrs, Estimated: ~8hrs)
+* Declan: Currently able to read in lists of running and paused programs from the backend, displayed to the frontend. Current goal for the program manager is still to be able to invoke commands such as stop, start, pause, and continue. Need figure out how to differentiate between multiple program manager commands on a POST request to the backend (Actual: ~8hrs, Estimated: ~8hrs)
+* Andy: Set up basic functionality with the wifi web page so now it will transmit a GET request to the web server which will activate the shell scripts for the respective command. This was done by adding buttons that the user can click to invoke the features that we previously implemented for scanning and displaying the nearby network names. Also, configured the POST request to send user data to the back end web server in order to allow the user to connect to the internet. Now the user no longer needs to do anything other than interact with the webpage to configure their network.  (Actual: ~6hrs, Estimated: ~6hrs)
+* Anthony: Continued working with Rock to understand and finish the pin manager page and its functionality from backend and frontend.  Can run all of his scripts through a RESTful api call, just need to complete all functionality. Reordered and reorganized some of my Flutter widgets to render faster and better. Created an Error Service class that will be worked on shortly. Will continue finishing our project the next few weeks. Still hoping the wifi page and program manager page will have some progress and be almost completely finished by the end of week 4. Wifi page is very close to being finished. Program manager has some work to do and the pin manager is somewhat close to being done. (Actual: ~12hrs, Estimated: ~12hrs)
+* Rock: Made a lot of progress with the pin manager. The functionality that failed for the demo is now working. I needed to fix the package installation and fix the import statement in the source file. I also added a new feature to update a pin with a different physical value that the user can specify and removed deprecated code. I then added logging to a log file giving helpful messages to aid in debugging or just to help be more clear as to what is going on. I submitted a PR containing those changes and additions. (Actual: ~12hrs, Estimated: ~10hrs)
+
+# Discussion
+Looking towards our last 2 weeks of development, we still have certain goals we want to meet before we start to wrap up our last term of senior design. <br><br>
+Good progress has been made these past few weeks towards completing program and pin management from the board. Anthony has been working alongside Rock to completely connect the pin management functionality of the board with the web frontend. In terms of the frontend, the wifi setup/login page is far enough such that users can scan for and connect to local networks properly. Anthony has been making steady progress towards completing the pin manager page by working with Rock to completely understand his code. Declan has been working towards completing the program manager page but this page still needs the most work, as it simply does not yet support all of the commands we wanted to support on the frontend (start, stop, pause, continue). For the frontend as a whole, we also want to look for places where we can present alert dialogs to users in the case of certain errors. <br><br>
+Draven has worked with a few members of the team to review his latest pull request for the command line utility. Draven also put together a usage guide aimed at describing what each of the commands do with some possible use cases. Rock has been successfully addressing some of the pin manager issues presented in our winter term demo. The latest changes from Rock are also on a pull request pending complete approval/review from the team. We are looking to wrap up these pull requests for both the command line utility and pin manager alike early in week 4 so that those changes are 100% covered and we can move forward. Overall, we will be working hard to ensure we meet the development goals we set out at the beginning of the term.
+# Plan Update
+Our current plan update is to still finish the core functionalities of our project. The wifi setup part of the core functionality is very close to being finished. The pin manager and program manager pages are a little bit behind schedule and it will be tough to finish them before the end of week 5. Arranging the frontend UI, error handling, and testing the entire system will be some big topics that we will be finishing by the end of the project.
+# Conclusion
+As week 4 of the spring term approaches, the team will continue to finish and polish our core features by primarily focusing on our web front end these next 2 weeks. The wifi core functionality is close to finished, pin manager is about 70% done, and the program manager is 50% done.  We will continue to polish our product in the next 2 weeks and handle a few test cases and other major issues we have discovered so far. After completing the core functionalities by the end of week 4, the team will be continuing to work on our stretch goals and polishing our core functionalities.
