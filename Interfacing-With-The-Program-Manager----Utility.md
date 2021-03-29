@@ -6,8 +6,8 @@ The program manager is a feature of the hobby-hub which will allow you to be abl
 [-h|--help] usage instructions. Help output.<br>
 [-r|--restart] restarts the currently running programs.<br>
 [-s|--stop] kills the currently running and paused programs.<br>
-[-p|--pause] pauses the currently running programs.<br>
-[-c|--continue] resumes currently paused programs.<br>
+[-p|--pause] [program_file] pauses the currently running program(s).<br>
+[-c|--continue] [program_file] resumes currently paused program(s).<br>
 [-l|--list] lists currently running programs.<br>
 [-t|--transfer] program_file transfers program to staging directory.<br>
 [-z|--remove] program_file stop and remove provided program.<br>
@@ -25,11 +25,11 @@ Kills and restarts all of the currently running, stopped, and paused programs.
 ## stop [-s]
 Kills all currently running and paused programs. Note, does NOT remove stopped programs in the staging directory. this means stopped programs WILL be restarted upon power off and reboot and/or when the restart parameter is used. 
 
-## pause [-p]
-Pauses the currently running programs. has no effect on already paused or stopped programs. The difference between stop and pause is that paused programs will retain state when they are paused. Therefore after continuing a paused process, it will continue to operate as it had left off. 
+## pause [-p] [program_file]
+Pauses the currently running program(s). If called with just [-p], it will pause ALL currently running programs. Alternatively, if passed in the name of a specific running program it will instead only pause that program. has no effect on already paused or stopped programs. The difference between stop and pause is that paused programs will retain state when they are paused. Therefore after continuing a paused process, it will continue to operate as it had left off. 
 
-## continue [-c]
-Resumes currently paused programs. has no effect on stopped or already running programs.
+## continue [-c] [program_file]
+Resumes currently paused program(s). If called with just [-c], it will continue ALL currently paused programs. Alternatively, if passed in the name of a specific paused program it will instead only resume that program. has no effect on stopped or already running programs.
 
 ## list [-l]
 prints a list of both running and paused programs to the terminal for the user to see. when attempting to manipulate single programs (ie: remove or transfer) use the program names exactly as they appear when they are listed here. 
