@@ -18,6 +18,9 @@ A review of competing products, investigation and explanation of each two approa
 # User setup instructions
 --> [VS Code Development Setup Instructions](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Setup-for-Development) <--
 
+## Interfacing with the program manager
+--> [Command line utility user guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Interfacing-With-The-Program-Manager----Utility)<--
+
 # Weekly Status Reports:
 Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
 
