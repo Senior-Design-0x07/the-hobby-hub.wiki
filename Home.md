@@ -3,22 +3,22 @@
 Home Page for the hobby hub project. Created by MSOE 2020 senior design team 0x07 
 
 ***
-
-# Project Proposal:
+# Project documents
+### Project Proposal:
 The project proposal is a formal description of the project. It includes a description, required technologies and facilities and a detailed development plan of the project lifecycle.<br>
 --> [Project Proposal](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Project-Proposal) <--
-
-# Technology Concept and Investigation Report:
+#### Technology Concept and Investigation Report:
 A review of competing products, investigation and explanation of each two approaches to solving the problem, and project standards/constrains analysis.  <br>
 --> [Technology Concept and Investigation Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Technology-Concept-and-Investigation-Report) <--
 
-# System Requirements Specification Report
+### System Requirements Specification Report
 --> [System Requirements Specification Report](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/System-Requirements-Specification-Report) <--
 
-# User setup instructions
+# Usage Documents
+### User setup instructions
 --> [VS Code Development Setup Instructions](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Setup-for-Development) <--
 
-## Interfacing with the program manager
+### Interfacing with the program manager
 --> [Command line utility user guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Interfacing-With-The-Program-Manager----Utility)<--
 
 # Weekly Status Reports:
