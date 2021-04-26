@@ -1,0 +1,34 @@
+# Spring Term - Week 8 - Status Report
+**Team:** 0x07 <br>
+**Members:** Draven Schilling, Andrew Iliescu, Declan Bruce, Rock Boynton, Anthony Bartman <br>
+# Executive Summary:
+This week we fully flushed out the functionality of all of our standard features and tested them to ensure that everything is working as intended. It has been a matter of ensuring that everything synergizes and continues to work as expected. With the basic design and functionality of the website built as well as the backend and frontend working together, we are finally at a point where we feel comfortable demoing our work and showing it off. Since we took extra time to ensure that bugs are at a minimum and our fixes work as advertised, we are quite elated with all that we managed to accomplish. 
+
+# Status Update: 
+### Completed Milestones:
+* Program manager page has been merged in. awaiting final testing.
+* Continued work on final report
+* Front end error logging
+### Current Milestones:
+* Extensive testing of integration is needed to verify no major bugs are left
+* Finish development of pin manager web page
+* Continue work on final report
+* Outline poster
+* Develop better test programs for demo
+### Actual/Estimated Effort
+* As with last week, we wanted to be completely done with development this week. Unfortunately this is not the case. However the program manager page is merged in and realistically all that’s being done is some final touch ups on the web side. At this point, a lot of our focus has transitioned to the wrap up documentation. Some good progress has started here and for the most part we did a good job documenting along the way so hopefully the final reports won’t be too bad. Overall, the team is working through the challenges, we are a little behind but nothing unmanageable.
+### Individual Contributions
+* Draven: Helped review and merge in a few changes. Mostly worked on the final report. For the report I finished all of the project objectives, abstract and started on the requirements and specifications. (Actual: ~8hrs, Estimated: ~8hrs)
+* Declan: Working towards completing documentation on the web-related features that I’ve worked on in the final report. Also looking to create a rough layout for our poster so we can organize a lot of the information we’ve already wrote about our project (Actual: ~5hrs, Estimated: ~5hrs)
+* Andy: Began looking at the final report and assigning sections to work on for it. Currently working on the budget and user manual sections specifically, while also inserting additions where needed like the design documentation and device testing sections. (Actual: ~5hrs, Estimated: ~5hrs)
+* Anthony: Finally finished the pin manager, time to run it through a ton of testing. Logging system, WiFi, and Program manager front and backend code has been fully merged in. I have taken the lead to clean up some rough ends with the wifi and program manager pages on the frontend by adding a little bit of error checking and making all the pages uniformly look nice.  The version 1.0 of the website is 95% finished and will be finished and tested by Wednesday.  Once the website is finished, Draven will be working on creating sample programs and a demo with our full product. (Actual: ~17hrs, Estimated: ~15hrs)
+* Rock: Finishing up the pin manager fixes. After that just working on adding documentation for the components I have worked on, luckily I have been mostly documenting as I worked through it. Also thinking about the poster layout and prioritizing content for that. (Actual: ~10hrs, Estimated: ~10hrs)
+
+# Discussion
+For our latest week of senior design, we’ve been able to bring our work together and continue working on bug fixes. We will continue to work out any major bugs we come across, but we are able to shift the majority of our focus on the final report and poster for the end of the term. <br><br>
+A lot of work was put forth by Anthony towards trying to wrap up the web side of development by merging together the program manager, wifi setup, and pin manager pages in the most current states. From there, he has also been looking towards aligning the look of each of the pages with things like messages to inform the user and error handling in mind. Rock was able to make further progress on pin manager related bug fixes while working with Anthony such that he could wrap up the pin manager web page. After wrapping up most of the work for their respective web pages, Declan and Andy are primarily focusing on completing the final report and any other relevant documentation. Declan was assigned with generating a rough layout for the poster for the end of this term. Similar to previous weeks, Draven has been available to help anyone on the team manage merging conflicts while putting more work towards the content and layout of our final report. We established what sections of documentation everyone needs to focus on during these lasts weeks such that we can bring everything to a smooth close. <br><br>
+All in all, the work is split up for the final report. We are not quite as far as we’d like to be with our final report but we are still in good standing with high hopes for getting everything done and to the level of quality we originally planned.
+# Plan Update
+Our current plan update is to finish up the website fully this week, begin testing it for errors and bugs, and then create a sample program that fully encapsulates our project. In terms of development, the frontend continues to make big progress this week. All branches have been merged from the frontend and have been made to look nice together. The frontend for the web is still focusing on error handling, fully testing each web page, and the overall look of the website by the Wednesday of this week. After the website is finished, Draven will begin working on creating a sample program. Otherwise, we will look towards completing our final report and related submissions for the end of the term.
+# Conclusion
+Looking towards our next week of senior design for spring term, the team will be working hard to complete all of the necessary sections on the final report. With the work divided up, we plan to make steady progress this next week so that things like the poster and project demonstrations to other senior design groups/advisors do not appear as issues for the following week of work. Ideally, by the end of this week provided the website is 100% finished, Draven will begin working on creating some neat sample programs that fully encapsulate our project. After fully testing our project, the team will continue writing the final report, poster, and two presentations to finish our senior design project.
