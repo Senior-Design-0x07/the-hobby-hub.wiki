@@ -16,7 +16,7 @@ This week we finished writing the implementing user test programs and integratin
 ### Actual/Estimated Effort
 * This week the top priority was getting the demo and presentation recorded to submit at the end of the week. This indeed was accomplished as planned except in addition we wanted to do a little more work on the final report and the poster. The report got some additions done with really only the user manual and documentation left to import. This however was largely completed during development so it shouldn’t be too bad. Lastly, the poster; we wanted to have an outline done this week and unfortunately that did not happen. Realistically now during week 10 our focus will be on completing this poster.
 ### Individual Contributions
-* Draven: Created demo programs, circuit, and verified functionality for demo. Recorded demos for the final presentation. (Actual: ~8hrs, Estimated: ~8hrs)
+* <b>Draven:</b> Created demo programs, circuit, and verified functionality for demo. Recorded demos for the final presentation. (Actual: ~8hrs, Estimated: ~8hrs)
 * Declan: Mostly put work towards a small portion of our final presentation and getting a good recording with the group. Still need to select what information we want on the poster (Actual: ~5hrs, Estimated: ~5hrs)
 * Andy: Worked on the final report and on the powerpoint presentation to ensure everything was completed to a certain level of quality. (Actual: ~5hrs, Estimated: ~5hrs)
 * Anthony: Added one final feature for the web towards the beginning of the week and tested it thoroughly in order to allow Draven to finish our technical and pitch hobby-hub demos. Finished our presentation and now will finish writing the report for the sections I finished for the web. (Actual: ~11hrs, Estimated: ~9hrs)
