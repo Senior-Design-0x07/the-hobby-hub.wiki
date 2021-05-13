@@ -21,6 +21,10 @@ A review of competing products, investigation and explanation of each two approa
 ### Interfacing with the program manager
 --> [Command line utility user guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Interfacing-With-The-Program-Manager----Utility)<--
 
+### Using the Python package
+--> [Python Package User Guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Python-Package-User-Guide)<--
+
+
 # Weekly Status Reports:
 Weekly status reports help communicate exactly what was done on the project each week and the projected goals for the following week. 
 
