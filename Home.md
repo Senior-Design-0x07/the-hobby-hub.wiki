@@ -22,7 +22,7 @@ A review of competing products, investigation and explanation of each two approa
 --> [Command line utility user guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Interfacing-With-The-Program-Manager----Utility)<--
 
 ### Using the Python package
---> [Python Package User Guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Python-Package-User-Guide)<--
+--> [Python Package User Guide](https://github.com/Senior-Design-0x07/the-hobby-hub/wiki/Using-the-Pin-Manager-Package)<--
 
 
 # Weekly Status Reports:
